@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="app-version" content="11.2-furigana">
+  <meta name="description" content="Latihan kanji Irodori Nyuumon, Shokyuu 1, dan Shokyuu 2. Flashcard, bushu, furigana, dan latihan soal kanji pilihan ganda dengan kalimat Jepang.">
+  <meta property="og:title" content="Irodori Kanji — Belajar sedikit demi sedikit">
+  <meta property="og:description" content="Pilih level Nyuumon A1, Shokyuu 1 A2, atau Shokyuu 2 A2. Latihan flashcard dan ribuan variasi soal per bab maupun acak rentang bab.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/images/favicon-transparent.png">
+  <link rel="stylesheet" href="assets/css/base.css?v=10.3-music-control">
+  <link rel="stylesheet" href="assets/css/polish.css?v=10.3-music-control">
+  <link rel="stylesheet" href="assets/css/materials.css?v=11.2-furigana">
+  <title>Irodori Kanji · Belajar Bahasa Jepang</title>
+
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#beranda" aria-label="Irodori Kanji — kembali ke beranda" id="brand-home">
+        <img class="brand-logo" src="assets/images/ambuy-logo-transparent.png" alt="Logo Ambuy" width="82" height="54">
+        <span><strong>irodori kanji</strong><small>NIHON-GO NOTEBOOK</small></span>
+      </a>
+      <nav class="topnav" aria-label="Navigasi utama" id="study-nav" hidden>
+        <a href="#materi" id="material-nav" aria-label="MATERI">MATERI</a><a href="#kotoba" id="k-nav" aria-label="KOTOBA">KOTOBA</a><a href="#belajar" aria-label="KANJI">KANJI</a><a href="#kuis" aria-label="LATIHAN">LATIHAN</a>
+        <a href="#catatan" aria-label="CATATAN">CATATAN</a>
+      </nav>
+      <button type="button" id="switch-level" class="switch-level" hidden>← Ganti Level</button>
+      <div class="home-header-tools">
+        <a href="https://www.irodori.jpf.go.jp/en/" target="_blank" rel="noopener noreferrer">Materi Irodori resmi ↗</a>
+        <span class="language-badge" aria-label="Bahasa Jepang dan Indonesia">JA <span aria-hidden="true">/</span> <b>ID</b></span>
+      </div>
+    </header>
+    <noscript><p class="noscript-notice">Aktifkan JavaScript untuk memakai flashcard, filter, dan latihan soal.</p></noscript>
+
+    <main id="beranda">
+      <section id="level-picker" class="level-picker" aria-labelledby="level-title">
+        <div class="home-intro">
+          <div class="home-intro-copy">
+            <div class="level-eyebrow">IRODORI · TEMAN BELAJAR BAHASA JEPANG</div>
+            <h1 id="level-title">Belajar Jepang,<br><em>sedikit demi sedikit.</em></h1>
+            <p>Bangun kosakata, pahami kanji, dan uji ingatanmu. Mulai dari level yang sesuai, lalu belajar dengan ritmemu sendiri.</p>
+            <div class="intro-reassurance"><span aria-hidden="true"></span> Tanpa akun <span aria-hidden="true">·</span> Progres tersimpan di browser</div>
+          </div>
+          <div class="welcome-art" aria-hidden="true">
+            <span class="welcome-art-index">NIHON-GO / NOTE 01</span>
+            <span class="welcome-art-kanji" lang="ja">学</span>
+            <span class="welcome-art-caption">まなぶ · belajar</span>
+            <span class="welcome-stamp">毎日<br>少しずつ</span>
+          </div>
+        </div>
+        <div class="home-catalog-heading">
+          <h2>Pilih ruang belajarmu</h2>
+          <p>Tiga level, satu langkah awal.</p>
+        </div>
+        <div class="level-cards">
+          <button type="button" class="level-card" data-level="nyuumon" aria-label="Mulai belajar Nyuumon, level A1 untuk pemula">
+            <span class="level-card-top"><span>LEVEL 01 · PEMULA</span><span class="level-badge">A1</span></span>
+            <span class="level-title-jp" lang="ja">入門</span>
+            <strong>Nyuumon</strong>
+            <span class="level-card-desc">Kanji Bab 3–18 dan 842 kotoba Bab 1–18.</span>
+            <span class="level-card-foot"><span><b>93</b> kosakata kanji</span><span><b>92</b> kanji</span><span class="level-arrow" aria-hidden="true">↗</span></span>
+          </button>
+          <button type="button" class="level-card" data-level="s1" aria-label="Mulai belajar Shokyuu 1, level A2 dasar pertama">
+            <span class="level-card-top"><span>LEVEL 02 · DASAR PERTAMA</span><span class="level-badge">A2</span></span>
+            <span class="level-title-jp" lang="ja">初級一</span>
+            <strong>Shokyuu 1</strong>
+            <span class="level-card-desc">843 kotoba per bab, ditambah 183 kosakata kanji dan 207 kanji.</span>
+            <span class="level-card-foot"><span><b>183</b> kosakata</span><span><b>207</b> kanji</span><span class="level-arrow" aria-hidden="true">↗</span></span>
+          </button>
+          <button type="button" class="level-card" data-level="s2" aria-label="Mulai belajar Shokyuu 2, level A2 dasar lanjutan">
+            <span class="level-card-top"><span>LEVEL 03 · DASAR LANJUTAN</span><span class="level-badge">A2</span></span>
+            <span class="level-title-jp" lang="ja">初級二</span>
+            <strong>Shokyuu 2</strong>
+            <span class="level-card-desc">Lanjutkan latihan dengan materi Bab 1–18.</span>
+            <span class="level-card-foot"><span><b>178</b> kosakata</span><span><b>227</b> kanji</span><span class="level-arrow" aria-hidden="true">↗</span></span>
+          </button>
+        </div>
+        <div class="home-guide" aria-label="Cara belajar">
+          <div class="guide-step"><span class="guide-number" aria-hidden="true">01</span><div><strong>Pilih level</strong><p>Mulai dari materi yang paling pas.</p></div></div>
+          <div class="guide-step"><span class="guide-number" aria-hidden="true">02</span><div><strong>Balik &amp; ingat</strong><p>Pelajari kata lewat flashcard interaktif.</p></div></div>
+          <div class="guide-step"><span class="guide-number" aria-hidden="true">03</span><div><strong>Coba latihan</strong><p>Uji pemahaman, sedikit demi sedikit.</p></div></div>
+        </div>
+        <p class="level-source">Mengacu pada <a href="https://www.irodori.jpf.go.jp/assets/data/Kanji_all.pdf" target="_blank" rel="noopener noreferrer">daftar kanji resmi The Japan Foundation ↗</a>. Alat bantu belajar independen, tidak berafiliasi dengan The Japan Foundation.</p>
+      </section>
+      <div id="level-workspace" hidden>
+      <section class="hero" aria-label="Pengenalan">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> <span id="hero-level-name">IRODORI · NYUUMON A1</span> <span class="eyebrow-divider"></span> <span id="hero-chapters">BAB 3–18</span></div>
+          <h1>Satu kartu,<br><em>satu langkah.</em></h1>
+          <p class="hero-lead">Belajar kanji tidak harus terburu-buru. Lihat, ingat bacaannya, lalu balik kartunya.</p>
+          <div class="hero-stats" aria-label="Jumlah materi">
+            <div><strong id="stat-vocab">93</strong><span>kosakata kanji</span></div>
+            <i aria-hidden="true"></i>
+            <div><strong id="stat-kanji">92</strong><span>karakter kanji</span></div>
+            <i aria-hidden="true"></i>
+            <div><strong id="stat-chapters">16</strong><span>bab belajar</span></div>
+          </div>
+          <div class="hero-links"><a class="start-link" id="k-hero-jump" href="#kotoba" hidden>Kotoba Bab 1–18 <span aria-hidden="true">↗</span></a><a class="start-link" href="#belajar">Belajar kanji <span aria-hidden="true">↗</span></a><a class="start-link start-link-outline" href="#kuis">Latihan soal <span aria-hidden="true">→</span></a><a class="start-link material-hero-jump" id="material-hero-jump" href="#materi" hidden>Pilih materi Nyuumon <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+          <div class="vertical-jp">少しずつ、覚えていこう。</div>
+          <div class="art-paper"><span class="art-paper-index">IRODORI / 01</span><span class="art-kanji">学</span><span class="art-hira">まなぶ · belajar</span></div>
+          <div class="art-stamp">毎日<br>少しずつ</div>
+        </div>
+      </section>
+
+      <section class="material-section" id="materi" hidden aria-labelledby="material-heading">
+        <div class="section-heading material-heading">
+          <div><span class="section-kicker" id="material-level-kicker">MATERI / NYUUMON · A1</span><h2 id="material-heading">Pilih bab yang mau dicoba</h2><p id="material-description">Buka satu bab untuk belajar lewat slide, audio Choukai, dan aktivitas dari materi sumber.</p></div>
+          <span class="material-rating-summary" id="material-catalog-count"></span>
+          <div class="material-path" id="material-path" aria-label="Lokasi materi" hidden><span>MATERI</span><span aria-hidden="true">›</span><strong id="material-path-level">Nyuumon</strong><span aria-hidden="true">›</span><span id="material-path-chapter">Bab 1</span></div>
+        </div>
+        <div class="material-catalog" id="material-catalog" aria-label="Pilihan bab materi"></div>
+        <div id="material-viewer" hidden>
+        <button class="material-back-button" type="button" id="material-back">← Pilih bab lain</button>
+        <div class="material-shell">
+          <div class="material-slide-header">
+            <div class="material-slide-copy">
+              <span class="material-level-tag" id="material-level-tag">NYUUMON · BAB 1</span>
+              <h3 id="material-slide-title">おはようございます · Selamat pagi</h3>
+              <span class="material-explanation-label">PENJELASAN SLIDE</span>
+              <p id="material-slide-description">Pertanyaan pembuka dan tujuan belajar salam sehari-hari.</p>
+            </div>
+            <div class="material-slide-controls">
+              <button class="material-nav-button" type="button" id="material-prev" aria-label="Slide sebelumnya">← Sebelumnya</button>
+              <label class="sr-only" for="material-slide-select">Pilih slide</label>
+              <select id="material-slide-select" aria-label="Pilih halaman materi"></select>
+              <button class="material-nav-button material-nav-next" type="button" id="material-next" aria-label="Slide berikutnya">Berikutnya →</button>
+            </div>
+          </div>
+          <div class="material-slide-meta"><span id="material-slide-section">Pembuka</span><span id="material-slide-counter" role="status" aria-live="polite">Slide 1 dari 26</span></div>
+          <div class="material-image-frame"><img id="material-slide-image" src="assets/materials/nyuumon/bab1/slides/slide-01.webp" alt="Slide 1: おはようございます · Selamat pagi. Pertanyaan pembuka dan tujuan belajar salam sehari-hari." width="1600" height="900" decoding="async"></div>
+          <div id="material-exercise" class="material-exercise" hidden></div>
+          <div class="material-progress" role="progressbar" aria-label="Kemajuan membaca slide" aria-valuemin="1" aria-valuemax="26" aria-valuenow="1"><span id="material-progress-fill"></span></div>
+          <div class="material-audio-area">
+            <div class="material-audio-heading"><div><span class="section-kicker">AUDIO TERTANAM</span><h4 id="material-audio-heading" hidden>Audio Choukai pada slide ini</h4></div><p id="material-audio-empty" hidden>Tidak ada audio tertanam pada slide ini.</p></div>
+            <div id="material-audio-list" class="material-audio-list"></div>
+          </div>
+          <p class="material-keyboard-hint">Gunakan tombol sebelumnya/berikutnya atau pilih halaman. Di komputer, tombol ← dan → juga berpindah slide.</p>
+          <p class="material-source-credit">Slide dan audio: <a href="https://sites.google.com/view/jf-irodori/bahan-ppt" target="_blank" rel="noopener noreferrer">PPT pengajar IRODORI · Japan Foundation Jakarta</a>. Penjelasan website ini adalah alat bantu belajar independen.</p>
+        </div>
+        <section class="material-can-do" id="material-can-do" aria-labelledby="material-can-do-heading">
+          <div class="material-can-do-heading"><div><span class="section-kicker">LATIHAN / REFLEKSI</span><h3 id="material-can-do-heading">Cek target Can-do Bab 1</h3><p>Pilih penilaian diri sesuai target Can-do pada materi bab ini. Pilihan tersimpan di browser ini.</p></div><span id="material-rating-summary" class="material-rating-summary" role="status" aria-live="polite">0 dari 4 target dinilai</span></div>
+          <div id="material-can-do-list" class="material-can-do-list">
+            <div class="material-can-do-item" data-cando-id="meeting"><p>Saya dapat mengucapkan salam ketika bertemu seseorang.</p><div class="material-rating-buttons" role="group" aria-label="Nilai target salam saat bertemu"><button type="button" data-score="1" aria-label="1 bintang: masih sulit" aria-pressed="false">★</button><button type="button" data-score="2" aria-label="2 bintang: bisa" aria-pressed="false">★★</button><button type="button" data-score="3" aria-label="3 bintang: bisa dengan baik" aria-pressed="false">★★★</button></div></div>
+            <div class="material-can-do-item" data-cando-id="parting"><p>Saya dapat mengucapkan salam ketika berpisah.</p><div class="material-rating-buttons" role="group" aria-label="Nilai target salam perpisahan"><button type="button" data-score="1" aria-label="1 bintang: masih sulit" aria-pressed="false">★</button><button type="button" data-score="2" aria-label="2 bintang: bisa" aria-pressed="false">★★</button><button type="button" data-score="3" aria-label="3 bintang: bisa dengan baik" aria-pressed="false">★★★</button></div></div>
+            <div class="material-can-do-item" data-cando-id="thanks"><p>Saya dapat menyampaikan terima kasih dan meminta maaf.</p><div class="material-rating-buttons" role="group" aria-label="Nilai target berterima kasih dan meminta maaf"><button type="button" data-score="1" aria-label="1 bintang: masih sulit" aria-pressed="false">★</button><button type="button" data-score="2" aria-label="2 bintang: bisa" aria-pressed="false">★★</button><button type="button" data-score="3" aria-label="3 bintang: bisa dengan baik" aria-pressed="false">★★★</button></div></div>
+            <div class="material-can-do-item" data-cando-id="stamps"><p>Saya dapat memahami makna stiker pesan sederhana.</p><div class="material-rating-buttons" role="group" aria-label="Nilai target memahami stiker pesan"><button type="button" data-score="1" aria-label="1 bintang: masih sulit" aria-pressed="false">★</button><button type="button" data-score="2" aria-label="2 bintang: bisa" aria-pressed="false">★★</button><button type="button" data-score="3" aria-label="3 bintang: bisa dengan baik" aria-pressed="false">★★★</button></div></div>
+          </div>
+          <p class="material-rating-legend">1 bintang: masih sulit · 2 bintang: bisa · 3 bintang: bisa dengan baik.</p>
+        </section>
+        </div>
+      </section>
+
+<section class="kotoba-section" id="kotoba" hidden aria-labelledby="kotoba-heading">
+  <div class="section-heading">
+    <div><span class="section-kicker" id="kicker-kotoba">00 / KOTOBA · NYUUMON A1</span><h2 id="kotoba-heading">Kotoba Bab 1–18</h2><p id="kotoba-description">Flashcard kosakata per bab, pencarian, dan latihan terjemahan dua arah.</p></div>
+    <div class="progress-badge"><span class="progress-dot"></span><span id="k-known-summary">0 kosakata dikuasai</span></div>
+  </div>
+  <div class="material-empty-state" id="k-unavailable" hidden><h3>Kotoba untuk level ini belum tersedia</h3><p>Belum ada daftar Kotoba Shokyuu 2 yang ditambahkan. Materi kanji dan latihan yang sudah ada tetap dapat dipakai melalui tab lainnya.</p></div>
+  <div class="kotoba-shell" id="k-content">
+    <div class="k-mode-tabs">
+      <button type="button" id="k-mode-card" class="active" aria-pressed="true">▣ Flashcard Kotoba</button>
+      <button type="button" id="k-mode-quiz" aria-pressed="false">✎ Latihan Terjemahan</button>
+      <button type="button" id="k-mode-table" aria-pressed="false">☷ Daftar Kosakata</button>
+    </div>
+    <div class="k-body" id="k-study-area">
+      <div class="k-controls">
+        <label>Pilih bab<select id="k-card-chapter"></select></label>
+        <label class="k-search">Cari kosakata<input id="k-search" type="search" autocomplete="off" placeholder="Kanji, kana, atau arti..."></label>
+      </div>
+      <p class="k-chapter-context" id="k-chapter-context" aria-live="polite"></p>
+      <div class="k-stat"><strong id="k-card-count">842 entri</strong> · <span id="k-card-index">Kartu 1</span></div>
+      <button class="k-card" id="k-card" type="button" aria-label="Balik flashcard" aria-live="polite"></button>
+      <div class="k-actions"><button class="k-btn" id="k-prev">← Sebelumnya</button><button class="k-btn" id="k-shuffle">⤨ Acak</button><button class="k-btn" id="k-mark">✓ Tandai hafal</button><button class="k-btn primary" id="k-next">Berikutnya →</button></div>
+      <p class="k-help">Ketuk kartu untuk melihat arti dan bacaannya. Bentuk perubahan kata hanya ditampilkan bila tercantum pada daftar.</p>
+    </div>
+    <div class="k-body" id="k-table-area" hidden>
+      <div class="k-controls"><label>Pilih bab<select id="k-table-chapter"></select></label><label class="k-search">Cari<input type="search" id="k-table-search" placeholder="Cari kata, bacaan, arti..." autocomplete="off"></label></div>
+      <p class="k-stat" id="k-table-count">Daftar kotoba</p>
+      <div class="k-table-scroll"><table class="k-table"><thead><tr><th>Bab</th><th>Bahasa Jepang</th><th>Arti Indonesia</th></tr></thead><tbody id="k-table-rows"></tbody></table></div>
+    </div>
+    <div class="k-body" id="k-quiz-area" hidden>
+      <div class="k-setup" id="k-settings">
+        <div class="full"><label>Mode pemilihan bab</label><div class="k-modepick"><button class="active" type="button" id="k-single">Per bab</button><button type="button" id="k-range">Acak rentang bab</button></div></div>
+        <label id="k-chapter-wrap">Pilih bab<select id="k-quiz-chapter"></select></label>
+        <label id="k-from-wrap" hidden>Mulai dari bab<select id="k-from"></select></label>
+        <label id="k-to-wrap" hidden>Sampai bab<select id="k-to"></select></label>
+        <label>Jenis latihan<select id="k-quiz-kind"><option value="choice">Pilihan ganda terjemahan</option><option value="match">Cocokkan pasangan</option></select></label>
+        <label>Arah terjemahan<select id="k-direction"><option value="mixed">Campuran Jepang ↔ Indonesia</option><option value="jp-id">Jepang → Indonesia</option><option value="id-jp">Indonesia → Jepang</option></select></label>
+        <label id="k-amount-wrap">Jumlah soal<select id="k-amount"><option value="10">10 soal</option><option value="20" selected>20 soal</option><option value="50">50 soal</option><option value="100">100 soal</option><option value="all">Semua kosakata terpilih</option></select></label>
+        <label id="k-pairs-wrap" hidden>Pasangan tiap sesi<select id="k-pairs"><option value="5">5 pasang</option><option value="8" selected>8 pasang</option><option value="10">10 pasang</option></select></label>
+        <div class="full"><p class="k-stat" id="k-pool-label">Siap memulai</p><button type="button" class="k-btn primary" id="k-start">Mulai latihan ↗</button></div>
+      </div>
+      <div id="k-play" class="k-quiz-main" hidden><div class="k-quiz-progress" id="k-progress">Soal 1</div><div id="k-question"></div><div id="k-options"></div><div class="k-feedback" id="k-feedback" hidden></div><div class="k-quiz-nav"><button class="k-btn" id="k-exit">← Pengaturan</button><button class="k-btn primary" id="k-nextq" hidden>Soal berikutnya →</button></div></div>
+      <div id="k-result" class="k-quiz-main k-finish" hidden><div class="section-kicker">LATIHAN SELESAI</div><h3 id="k-result-score">0 / 0</h3><p id="k-result-description"></p><button class="k-btn primary" id="k-again">Latihan lagi ↗</button></div>
+      <p class="k-help">Arti mengikuti PDF yang diunggah. Jika ada ejaan, bacaan, atau terjemahan yang tampak janggal, periksa dokumen sumber; beberapa entri memiliki salah ketik.</p>
+    </div>
+  </div>
+</section>
+
+      <section id="belajar" class="study-section" aria-labelledby="study-heading">
+        <div class="section-heading">
+          <div><span class="section-kicker">01 / LATIHAN</span><h2 id="study-heading">Ruang belajar</h2><p>Pilih jenis materi, kemudian pelajari sesuai ritmemu.</p></div>
+          <div class="progress-badge"><span class="progress-dot"></span><span id="progress-summary">0 dari 93 dikuasai</span></div>
+        </div>
+
+        <div class="study-tabs" role="tablist" aria-label="Jenis materi">
+          <button class="study-tab is-active" id="tab-kosakata" role="tab" aria-controls="study-panel" aria-selected="true" data-mode="kosakata"><span class="tab-num">01</span><strong>Kosakata Irodori</strong><small id="tab-vocab-desc">93 kartu · sesuai bab</small></button>
+          <button class="study-tab" id="tab-kanji" role="tab" aria-controls="study-panel" aria-selected="false" data-mode="kanji"><span class="tab-num">02</span><strong>Bacaan lain</strong><small id="tab-kanji-desc">92 kanji · on, kun &amp; bushu</small></button>
+        </div>
+
+        <div class="workspace" id="study-panel" role="tabpanel" aria-labelledby="tab-kosakata">
+          <div class="workspace-tools">
+            <div class="view-switch" aria-label="Mode belajar">
+              <button class="view-button is-active" data-view="kartu" aria-pressed="true"><span aria-hidden="true">▣</span> Flashcard</button>
+              <button class="view-button" data-view="tabel" aria-pressed="false"><span aria-hidden="true">☷</span> Tabel bacaan</button>
+            </div>
+            <div class="filters">
+              <label class="select-box"><span class="sr-only">Filter bab</span><select id="chapter-filter"><option value="all">Semua bab</option></select><span class="select-arrow" aria-hidden="true">⌄</span></label>
+              <label class="search-box"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Cari materi</span><input type="search" id="study-search" placeholder="Cari kanji / arti..." autocomplete="off"></label>
+            </div>
+          </div>
+
+          <div id="card-view" class="card-view">
+            <div class="card-topline"><span id="deck-kind">KOSAKATA IRODORI</span><span id="card-position">Kartu 1 dari 93</span></div>
+            <button id="flip-card" class="flip-card" type="button" aria-label="Balik kartu untuk melihat jawaban" aria-live="polite">
+              <span class="card-inner">
+                <span class="card-face card-front"><span class="paper-corner">字</span><span id="card-chapter" class="flash-eyebrow">BAB 3</span><span id="card-phrase" class="card-phrase" lang="ja">名前</span><span class="tap-hint">Ketuk untuk melihat jawaban <span aria-hidden="true">↗</span></span></span>
+                <span class="card-face card-back"><span class="paper-corner">字</span><span class="flash-eyebrow">JAWABAN</span><span id="back-phrase" class="back-phrase" lang="ja">名前</span><span id="back-reading" class="back-reading" lang="ja">なまえ</span><span id="back-romaji" class="back-romaji">namae</span><span id="back-meaning" class="back-meaning">Nama</span><span id="back-extra" class="back-extra"></span><span id="back-kanji-list" class="kanji-readings" aria-label="Bacaan onyomi, kunyomi dan bushu"></span><span class="tap-hint">Ketuk untuk membalik kembali <span aria-hidden="true">↶</span></span></span>
+              </span>
+            </button>
+            <div class="card-actions"><button id="prev-btn" class="action-secondary" type="button">← <span>Sebelumnya</span></button><button id="known-btn" class="action-known" type="button" aria-pressed="false">✓ Tandai hafal</button><button id="shuffle-btn" class="action-minor" type="button">⤨ <span>Acak</span></button><button id="next-btn" class="action-primary" type="button"><span>Berikutnya</span> →</button></div>
+            <div class="study-tip">Di laptop: <kbd>Spasi</kbd> untuk membalik, <kbd>←</kbd> <kbd>→</kbd> untuk berpindah. Progres hafalan tersimpan di browser yang sama.</div>
+          </div>
+
+          <div id="table-view" class="table-view" hidden>
+            <div class="table-info"><div><strong id="table-title">Daftar kosakata</strong><small id="table-subtitle">Cari atau filter untuk melihat materi</small></div><span id="table-count">93 entri</span></div>
+            <div class="table-scroll"><table><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+          </div>
+          <div id="empty-state" class="empty-state" hidden><div class="empty-icon">探</div><h3>Tidak ditemukan</h3><p>Coba kata kunci lain atau pilih semua bab.</p><button id="reset-filter" type="button">Atur ulang filter</button></div>
+        </div>
+      </section>
+
+
+      <section id="kuis" class="quiz-section" aria-labelledby="quiz-heading">
+        <div class="section-heading quiz-section-head"><div><span class="section-kicker">02 / LATIHAN SOAL</span><h2 id="quiz-heading">Latihan kanji per bab</h2><p>Pilih bab tertentu atau acak dari rentang bab, lalu tebak bacaan maupun arti kata kanji dalam kalimat.</p></div><span class="quiz-head-badge">4 PILIHAN GANDA</span></div>
+        <div class="quiz-shell">
+          <div class="quiz-setup" id="quiz-setup">
+            <div class="quiz-setup-label">PENGATURAN KUIS <span id="quiz-level-label">NYUUMON A1</span></div>
+            <div class="quiz-mode-switch" role="group" aria-label="Pilih mode latihan">
+              <button id="quiz-mode-chapter" type="button" class="quiz-mode-button is-active" aria-pressed="true"><span>01</span><strong>Latihan per bab</strong><small>Pilih satu bab untuk belajar terarah</small></button>
+              <button id="quiz-mode-range" type="button" class="quiz-mode-button" aria-pressed="false"><span>02</span><strong>Acak rentang bab</strong><small>Campur soal dari beberapa bab</small></button>
+            </div>
+            <div id="quiz-single-settings" class="quiz-settings quiz-settings-single">
+              <label>Pilih bab<select id="quiz-chapter"></select></label>
+              <label>Jenis pertanyaan<select id="quiz-type"><option value="mixed">Campuran bacaan + arti</option><option value="reading">Tebak bacaan hiragana</option><option value="meaning">Tebak arti Indonesia</option></select></label>
+            </div>
+            <div id="quiz-range-settings" class="quiz-settings" hidden>
+              <label>Dari bab<select id="quiz-range-from"></select></label>
+              <label>Sampai bab<select id="quiz-range-to"></select></label>
+            </div>
+            <div id="quiz-chapter-buttons" class="quiz-chapter-grid" aria-label="Pilih bab dengan cepat"></div>
+            <div class="quiz-settings quiz-settings-bottom">
+              <label>Jumlah soal<select id="quiz-limit"><option value="10">10 soal</option><option value="20" selected>20 soal</option><option value="30">30 soal</option><option value="50">50 soal</option><option value="100">100 soal</option><option value="all">Semua soal yang tersedia</option></select></label>
+              <label id="quiz-type-range-wrapper" hidden>Jenis pertanyaan<select id="quiz-type-range"><option value="mixed">Campuran bacaan + arti</option><option value="reading">Tebak bacaan hiragana</option><option value="meaning">Tebak arti Indonesia</option></select></label>
+            </div>
+            <p class="quiz-validation" id="quiz-validation" role="alert" hidden></p>
+            <div class="quiz-ready-row"><div><strong id="quiz-pool-count">Siap untuk berlatih</strong><small id="quiz-best"></small></div><button class="quiz-primary" id="quiz-start" type="button">Mulai latihan <span aria-hidden="true">↗</span></button></div>
+            <p class="quiz-setup-note">Soal diacak setiap sesi. Untuk menghindari pengulangan terlalu cepat, kata yang berbeda akan didahulukan. Bank mencakup kalimat kontekstual dan pola kalimat latihan kosakata.</p>
+          </div>
+          <div class="quiz-play" id="quiz-play" hidden>
+            <div class="quiz-progress-top"><span id="quiz-counter">Soal 1 dari 10</span><strong id="quiz-score">Benar 0</strong></div>
+            <div class="quiz-progress-bar"><span id="quiz-progress-fill"></span></div>
+            <p class="quiz-prompt" id="quiz-prompt">Bagaimana bacaan kata yang <strong>ditandai</strong> dalam kalimat ini?</p>
+            <div class="quiz-sentence" id="quiz-sentence" lang="ja"></div>
+            <div class="quiz-options" id="quiz-options" role="group" aria-label="Pilihan jawaban"></div>
+            <div id="quiz-feedback" class="quiz-feedback" aria-live="polite" hidden></div>
+            <div class="quiz-bottom"><button type="button" id="quiz-stop" class="quiz-subtle">Akhiri latihan</button><button type="button" id="quiz-next" class="quiz-primary" hidden>Soal berikutnya →</button></div>
+          </div>
+          <div class="quiz-finish" id="quiz-finish" hidden>
+            <span class="quiz-finish-icon">完</span><span class="section-kicker">LATIHAN SELESAI</span>
+            <h3 id="quiz-final-score">8 / 10</h3><p id="quiz-final-text">Bagus! Terus berlatih.</p><small id="quiz-final-best"></small>
+            <div class="quiz-finish-actions"><button type="button" id="quiz-retry" class="quiz-primary">Ulangi latihan ↗</button><button type="button" id="quiz-back" class="quiz-subtle">Atur soal</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="catatan" class="notes-section" aria-labelledby="notes-heading">
+        <div class="section-heading"><div><span class="section-kicker">03 / CATATAN BELAJAR</span><h2 id="notes-heading">Kenali cara bacanya</h2><p>Kanji yang sama bisa memiliki bacaan berbeda sesuai konteks kata.</p></div></div>
+        <div class="notes-grid">
+          <article class="note-card"><span class="note-index">A / ONYOMI</span><div class="note-visual" lang="ja">山 <small>サン</small></div><h3>Bacaan serapan</h3><p><strong>Onyomi</strong> berasal dari bacaan Tionghoa dan ditulis dengan katakana, misalnya <span lang="ja">山 (サン)</span> pada <span lang="ja">富士山</span>.</p></article>
+          <article class="note-card"><span class="note-index">B / KUNYOMI</span><div class="note-visual" lang="ja">山 <small>やま</small></div><h3>Bacaan Jepang</h3><p><strong>Kunyomi</strong> adalah bacaan asli Jepang dan ditulis dengan hiragana, misalnya <span lang="ja">山 (やま)</span> yang berarti gunung.</p></article>
+          <article class="note-card note-card-warm"><span class="note-index">C / PENTING DIINGAT</span><div class="note-visual" lang="ja">今日 <small>きょう</small></div><h3>Konteks menentukan bacaan</h3><p>Bacaan khusus dan perubahan bunyi perlu dipelajari sebagai kosakata utuh. Contoh: <span lang="ja">今日 (きょう)</span> berarti hari ini.</p></article>
+        </div>
+        <div class="reading-extras" aria-label="Catatan variasi bacaan">
+          <details><summary>Tanggal dan hari <span aria-hidden="true">＋</span></summary><p><span lang="ja">1日</span> = ついたち, <span lang="ja">2日</span> = ふつか, <span lang="ja">3日</span> = みっか, <span lang="ja">4日</span> = よっか, <span lang="ja">5日</span> = いつか, <span lang="ja">6日</span> = むいか, <span lang="ja">7日</span> = なのか, <span lang="ja">8日</span> = ようか, <span lang="ja">9日</span> = ここのか, <span lang="ja">10日</span> = とおか, <span lang="ja">14日</span> = じゅうよっか, <span lang="ja">20日</span> = はつか, <span lang="ja">24日</span> = にじゅうよっか. Untuk hari: 月曜日 = げつようび (Senin), 水曜日 = すいようび (Rabu).</p></details>
+          <details><summary>Jam, menit, dan lantai <span aria-hidden="true">＋</span></summary><p><span lang="ja">4時</span> = よじ, <span lang="ja">7時</span> = しちじ, <span lang="ja">9時</span> = くじ. Menit: <span lang="ja">1分</span> = いっぷん, <span lang="ja">3分</span> = さんぷん, <span lang="ja">6分</span> = ろっぷん, <span lang="ja">8分</span> = はっぷん. Lantai: <span lang="ja">1階</span> = いっかい, <span lang="ja">3階</span> = さんがい, <span lang="ja">6階</span> = ろっかい, <span lang="ja">8階</span> = はっかい.</p></details>
+          <details><summary>Angka dan perubahan bunyi <span aria-hidden="true">＋</span></summary><p><span lang="ja">300</span> = さんびゃく, <span lang="ja">600</span> = ろっぴゃく, <span lang="ja">800</span> = はっぴゃく, <span lang="ja">3,000</span> = さんぜん, <span lang="ja">8,000</span> = はっせん. <span lang="ja">4月</span> = しがつ, <span lang="ja">7月</span> = しちがつ, <span lang="ja">9月</span> = くがつ. Pada gabungan kata, bunyi dapat berubah, misalnya <span lang="ja">入口</span> = いりぐち.</p></details>
+        </div>
+        <div class="reference-note"><span class="reference-sign">※</span><p>Materi disusun untuk belajar mandiri dan tidak berafiliasi dengan The Japan Foundation. Bacaan on/kun merupakan variasi umum (sebagian diambil dari KanjiAPI saat online); bushu menunjukkan radikal utama per karakter. Bacaan khusus dan perubahan bunyi dipelajari dari bentuk kosakata utuh.</p></div>
+      </section>
+      </div>
+    </main>
+
+    <footer class="footer"><div class="footer-brand"><img class="footer-logo-image" src="assets/images/ambuy-logo-transparent.png" alt="Logo Ambuy" width="58" height="38" loading="lazy"><span><strong>Irodori Kanji</strong><small>Belajar sedikit demi sedikit.</small></span></div><div class="footer-links"><a href="https://www.irodori.jpf.go.jp/en/" target="_blank" rel="noopener noreferrer">The Japan Foundation ↗</a><a href="https://www.irodori.jpf.go.jp/assets/data/Kanji_all.pdf" target="_blank" rel="noopener noreferrer">Daftar materi resmi ↗</a></div><p>© 2026 Irodori Kanji · Situs latihan independen</p></footer>
+  </div>
+
+
+
+
+  <script src="assets/js/course-data.js" defer></script>
+  <div class="music-dock" id="music-dock" aria-label="Kontrol musik">
+    <div class="music-track" aria-hidden="true">
+      <span class="music-note-icon">♫</span>
+      <span class="music-track-copy"><strong>snowfall</strong><small>Øneheart × reidenshi</small></span>
+    </div>
+    <button type="button" class="music-toggle" id="music-toggle" aria-label="Putar snowfall" aria-pressed="false">
+      <span class="music-toggle-icon" id="music-toggle-icon" aria-hidden="true">▶</span>
+      <span id="music-toggle-label">Putar</span>
+    </button>
+    <span class="music-status" id="music-status" role="status" aria-live="polite"></span>
+  </div>
+  <div class="music-player-stage" id="music-player-stage" aria-hidden="true"><div id="music-player"></div></div>
+  <script src="assets/js/starter-data.js" defer></script>
+  <script src="assets/js/quiz-data.js" defer></script>
+  <script src="assets/js/study-app.js" defer></script>
+  <script src="assets/js/kotoba-data.js" defer></script>
+  <script src="assets/js/shokyuu1-kotoba-data.js" defer></script>
+  <script src="assets/js/kotoba.js?v=10.5-materi-chapters" defer></script>
+  <script src="assets/js/materials-data.js" defer></script>
+  <script src="assets/js/materials-bab2-data.js?v=10.5-materi-chapters" defer></script>
+  <script src="assets/js/materials-bab3-data.js?v=10.6-materi-bab1-bab6" defer></script>
+  <script src="assets/js/materials-bab4-data.js?v=10.6-materi-bab1-bab6" defer></script>
+  <script src="assets/js/materials-bab5-data.js?v=10.6-materi-bab1-bab6" defer></script>
+  <script src="assets/js/materials-bab6-data.js?v=10.6-materi-bab1-bab6" defer></script>
+  <script src="assets/js/materials-exercises-data.js?v=11.1-audio-verified" defer></script>
+  <script src="assets/js/materials-expansion-data.js?v=11.0-full-curriculum" defer></script>
+  <script src="assets/js/materials-furigana.js?v=11.2-furigana" defer></script>
+  <script src="assets/js/materials.js?v=11.2-furigana" defer></script>
+  <script src="assets/js/interface.js?v=10.5-materi-chapters" defer></script>
+  <script src="assets/js/music-player.js?v=10.3-music-control" defer></script>
+</body>
+</html>
